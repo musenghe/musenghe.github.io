@@ -1,65 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>li 的个人主页</title>
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      font-family: system-ui, "Microsoft YaHei", sans-serif;
-      color: #172033;
-      background: linear-gradient(135deg, #e0f2fe, #ede9fe);
-    }
-
-    main {
-      width: min(100%, 680px);
-      padding: 48px;
-      text-align: center;
-      background: rgba(255, 255, 255, 0.88);
-      border: 1px solid rgba(255, 255, 255, 0.8);
-      border-radius: 24px;
-      box-shadow: 0 20px 60px rgba(79, 70, 229, 0.15);
-    }
-
-    .avatar {
-      width: 88px;
-      height: 88px;
-      display: grid;
-      place-items: center;
-      margin: 0 auto 24px;
-      border-radius: 50%;
-      color: white;
-      background: #6366f1;
-      font-size: 36px;
-      font-weight: 700;
-    }
-
-    h1 { margin: 0 0 16px; }
-    p { color: #64748b; line-height: 1.8; }
-
-    .tag {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      color: #4f46e5;
-      background: #eef2ff;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <div class="avatar">li</div>
-    <h1>你好，我是 li</h1>
-    <p>这是我的 GitHub Pages 测试主页。<br>现在，它已经可以通过互联网访问了。</p>
-    <span class="tag">工程师／开发者</span>
-  </main>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="musenghe 的个人主页：项目、技术实验与持续学习记录。" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>musenghe — 工程师 / 开发者</title>
+    <script>
+      try {
+        const saved = localStorage.getItem('musenghe-theme')
+        const theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-BTczTs5j.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-wVJEt6bx.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
